@@ -444,5 +444,272 @@
     "arxiv_id": "2309.00638",
     "advisor_related": false,
     "review": "reviews/Q25.md"
+  },
+  {
+    "id": "Q26",
+    "title": "Generating Synergistic Formulaic Alpha Collections via Reinforcement Learning",
+    "authors": [
+      "Shuo Yu",
+      "Hongyan Xue",
+      "Xiang Ao",
+      "Feiyang Pan",
+      "Jia He",
+      "Dandan Tu",
+      "Qing He"
+    ],
+    "year": "2023",
+    "venue": "KDD 2023",
+    "source_url": "https://arxiv.org/abs/2306.12964",
+    "project_url": "https://github.com/RL-MLDM/alphagen",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "2306.12964",
+    "advisor_related": false,
+    "review": "reviews/Q26.md"
+  },
+  {
+    "id": "Q27",
+    "title": "Navigating the Alpha Jungle: An LLM-Powered MCTS Framework for Formulaic Factor Mining",
+    "authors": [
+      "Yu Shi",
+      "Yitong Duan",
+      "Jian Li"
+    ],
+    "year": "2025",
+    "venue": "arXiv 2025",
+    "source_url": "https://arxiv.org/abs/2505.11122",
+    "project_url": "",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "2505.11122",
+    "advisor_related": false,
+    "review": "reviews/Q27.md"
+  },
+  {
+    "id": "Q28",
+    "title": "The Virtue of Complexity in Return Prediction",
+    "authors": [
+      "Bryan Kelly",
+      "Semyon Malamud",
+      "Kangying Zhou"
+    ],
+    "year": "2024",
+    "venue": "The Journal of Finance",
+    "source_url": "https://doi.org/10.1111/jofi.13298",
+    "project_url": "",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q28.md"
+  },
+  {
+    "id": "Q29",
+    "title": "Learning Multiple Stock Trading Patterns with Temporal Routing Adaptor and Optimal Transport",
+    "authors": [
+      "Hengxu Lin",
+      "Dong Zhou",
+      "Weiqing Liu",
+      "Jiang Bian"
+    ],
+    "year": "2021",
+    "venue": "KDD 2021",
+    "source_url": "https://arxiv.org/abs/2106.12950",
+    "project_url": "https://github.com/microsoft/qlib",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "2106.12950",
+    "advisor_related": false,
+    "review": "reviews/Q29.md"
+  },
+  {
+    "id": "Q30",
+    "title": "Autoencoder Asset Pricing Models",
+    "authors": [
+      "Shihao Gu",
+      "Bryan Kelly",
+      "Dacheng Xiu"
+    ],
+    "year": "2021",
+    "venue": "Journal of Econometrics",
+    "source_url": "https://doi.org/10.1016/j.jeconom.2020.07.009",
+    "project_url": "",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q30.md"
+  },
+  {
+    "id": "Q31",
+    "title": "Mamba Meets Financial Markets: A Graph-Mamba Approach for Stock Price Prediction",
+    "authors": [
+      "Ali Mehrabian",
+      "Ehsan Hoseinzade",
+      "Mahdi Mazloum",
+      "Xiaohong Chen"
+    ],
+    "year": "2024",
+    "venue": "arXiv 2024",
+    "source_url": "https://arxiv.org/abs/2410.03707",
+    "project_url": "",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "2410.03707",
+    "advisor_related": false,
+    "review": "reviews/Q31.md"
+  },
+  {
+    "id": "Q32",
+    "title": "Machine Learning and the Implementable Efficient Frontier",
+    "authors": [
+      "Theis Ingerslev Jensen",
+      "Bryan Kelly",
+      "Semyon Malamud",
+      "Lasse Heje Pedersen"
+    ],
+    "year": "2026",
+    "venue": "The Review of Financial Studies",
+    "source_url": "https://doi.org/10.1093/rfs/hhag022",
+    "project_url": "",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q32.md"
+  },
+  {
+    "id": "Q33",
+    "title": "Smart \"Predict, then Optimize\"",
+    "authors": [
+      "Adam N. Elmachtoub",
+      "Paul Grigas"
+    ],
+    "year": "2022",
+    "venue": "Management Science",
+    "source_url": "https://doi.org/10.1287/mnsc.2020.3922",
+    "project_url": "",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q33.md"
+  },
+  {
+    "id": "Q34",
+    "title": "FinRL: Deep Reinforcement Learning Framework to Automate Trading in Quantitative Finance",
+    "authors": [
+      "Xiao-Yang Liu",
+      "Hongyang Yang",
+      "Jiechao Gao",
+      "Christina Dan Wang"
+    ],
+    "year": "2021",
+    "venue": "ACM ICAIF 2021",
+    "source_url": "https://arxiv.org/abs/2111.09395",
+    "project_url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "2111.09395",
+    "advisor_related": false,
+    "review": "reviews/Q34.md"
+  },
+  {
+    "id": "Q35",
+    "title": "FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making",
+    "authors": [
+      "Yangyang Yu",
+      "Zhiyuan Yao",
+      "Haohang Li",
+      "Zhiyang Deng",
+      "Yupeng Cao",
+      "Zhi Chen"
+    ],
+    "year": "2024",
+    "venue": "NeurIPS 2024",
+    "source_url": "https://arxiv.org/abs/2407.06567",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "2407.06567",
+    "advisor_related": false,
+    "review": "reviews/Q35.md"
+  },
+  {
+    "id": "Q36",
+    "title": "Assessing Look-Ahead Bias in Stock Return Predictions Generated By GPT Sentiment Analysis",
+    "authors": [
+      "Paul Glasserman",
+      "Caden Lin"
+    ],
+    "year": "2023",
+    "venue": "arXiv / SSRN",
+    "source_url": "https://arxiv.org/abs/2309.17322",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "2309.17322",
+    "advisor_related": false,
+    "review": "reviews/Q36.md"
+  },
+  {
+    "id": "Q37",
+    "title": "创新对企业MD&A叙述性信息披露策略的影响",
+    "authors": [
+      "于李胜",
+      "王泽豪",
+      "王艳艳",
+      "李文涛"
+    ],
+    "year": "2024",
+    "venue": "南开管理评论",
+    "source_url": "https://nkglpl.nankai.edu.cn/",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": true,
+    "review": "reviews/Q37.md"
+  },
+  {
+    "id": "Q38",
+    "title": "Cross-Impact of Order Flow Imbalance in Equity Markets",
+    "authors": [
+      "Rama Cont",
+      "Mihai Cucuringu",
+      "Chao Zhang"
+    ],
+    "year": "2023",
+    "venue": "Quantitative Finance",
+    "source_url": "https://arxiv.org/abs/2112.13213",
+    "project_url": "",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "2112.13213",
+    "advisor_related": false,
+    "review": "reviews/Q38.md"
+  },
+  {
+    "id": "Q39",
+    "title": "MacroHFT: Memory Augmented Context-aware Reinforcement Learning On High Frequency Trading",
+    "authors": [
+      "Chuqiao Zong",
+      "Chaojie Wang",
+      "Molei Qin",
+      "Lei Feng",
+      "Xinrun Wang",
+      "Bo An"
+    ],
+    "year": "2024",
+    "venue": "KDD 2024",
+    "source_url": "https://arxiv.org/abs/2406.14537",
+    "project_url": "",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "2406.14537",
+    "advisor_related": false,
+    "review": "reviews/Q39.md"
+  },
+  {
+    "id": "Q40",
+    "title": "TLOB: A Novel Transformer Model with Dual Attention for Price Trend Prediction with Limit Order Book Data",
+    "authors": [
+      "Leonardo Berti",
+      "Gjergji Kasneci"
+    ],
+    "year": "2025",
+    "venue": "arXiv 2025",
+    "source_url": "https://arxiv.org/abs/2502.15757",
+    "project_url": "",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "2502.15757",
+    "advisor_related": false,
+    "review": "reviews/Q40.md"
   }
 ]

@@ -2,7 +2,7 @@
 
 [在线文献库](https://yancydan.github.io/Quant-paperbase/) · [GitHub 仓库](https://github.com/YancyDan/Quant-paperbase)
 
-Quant PaperBase 系统收录 **25 篇**量化投资核心顶刊与顶会文献，围绕**五大战场专题**组织，并内置**跨篇横向综述与跨战场对比分析**视图：
+Quant PaperBase 系统收录 **40 篇**量化投资核心顶刊与顶会文献（覆盖 *JF*、*RFS*、*Management Science*、*Journal of Econometrics*、*RAST*、*NeurIPS*、*KDD*、*AAAI*、*ACL*、*ICAIF* 及《会计研究》《南开管理评论》等），围绕**五大战场专题**组织，并内置**跨篇横向综述与跨战场对比分析**视图：
 
 1. **因子挖掘与抗衰减**：从机器学习实证资产定价、开源基准平台到生成式/LLM Agent 自动挖因子。
 2. **端到端时序与跨股预测**：跨股票注意力、图结构、动态隐因子与抗概念漂移增量学习。

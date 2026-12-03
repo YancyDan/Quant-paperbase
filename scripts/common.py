@@ -152,7 +152,8 @@ def load_catalog():
             'category': item['category'],
             'advisor_related': item['advisor_related'],
         })
-    if ids != PAPER_IDS or {p.stem for p in (ROOT / 'reviews').glob('*.md')} != ids:
+    expected_ids = {f'Q{i:02d}' for i in range(1, len(records) + 1)}
+    if ids != expected_ids or {p.stem for p in (ROOT / 'reviews').glob('*.md')} != ids:
         raise ValueError('Reviews and catalog IDs differ')
     return records, entries
 
@@ -163,30 +164,42 @@ TOPICS = {
     'LLM_Multimodal_Fundamental': '大模型与基本面信息定价',
     'HFT_Microstructure_LOB': '高频微观结构与跨频建模',
 }
-PAPER_IDS = {f'Q{i:02d}' for i in range(1, 26)}
 SYNTHESIS_IDS = {f'S{i:02d}' for i in range(1, 7)}
 SYNTHESIS_FIELDS = {'id', 'title', 'kind', 'topic', 'tldr', 'papers', 'file'}
 MARKDOWN_LINK = re.compile(r'\[([^\[\]\n]+)\]\(([^()\s]+)\)')
 
 
-def validate_markup(text, source):
+def current_paper_ids():
+    catalog = ROOT / 'data/papers.json'
+    if not catalog.is_file():
+        return PAPER_IDS
+    records = json.loads(catalog.read_text(encoding='utf-8'))
+    return {f'Q{i:02d}' for i in range(1, len(records) + 1)}
+
+
+PAPER_IDS = current_paper_ids()
+
+
+def validate_markup(text, source, paper_ids=None):
+    valid_papers = current_paper_ids() if paper_ids is None else paper_ids
     if PRIVATE_PATH.search(text):
         raise ValueError(f'{source}: local information found')
     for match in MARKDOWN_LINK.finditer(text):
         target = match[2]
         if target.startswith('#'):
-            if target[1:] not in PAPER_IDS and target not in {f'#synthesis/{i}' for i in SYNTHESIS_IDS}:
+            if target[1:] not in valid_papers and target not in {f'#synthesis/{i}' for i in SYNTHESIS_IDS}:
                 raise ValueError(f'{source}: invalid internal link {target}')
         else:
             public_url(target)
 
 
-def load_syntheses():
+def load_syntheses(paper_ids=None):
+    valid_papers = current_paper_ids() if paper_ids is None else paper_ids
     path = ROOT / 'data/syntheses.json'
     if path.is_symlink() or path.parent.is_symlink():
         raise ValueError('Synthesis index must be a regular source file')
     text = path.read_text(encoding='utf-8')
-    validate_markup(text, 'Synthesis index')
+    validate_markup(text, 'Synthesis index', valid_papers)
     records = json.loads(text)
     if not isinstance(records, list):
         raise ValueError('Synthesis index must be a list')
@@ -204,7 +217,7 @@ def load_syntheses():
             raise ValueError(f'{number}: invalid synthesis kind')
         papers = item['papers']
         if (not isinstance(papers, list) or not papers
-                or not all(isinstance(p, str) and p in PAPER_IDS for p in papers)
+                or not all(isinstance(p, str) and p in valid_papers for p in papers)
                 or len(set(papers)) != len(papers)):
             raise ValueError(f'{number}: invalid related paper IDs')
         relative = f'synthesis/{number}.md'
@@ -216,7 +229,7 @@ def load_syntheses():
         heading, _, body = essay.read_text(encoding='utf-8').partition('\n')
         if heading != f'# {number} · {title}' or not body.strip():
             raise ValueError(f'{number}: synthesis title differs from metadata or body is empty')
-        validate_markup(body, number)
+        validate_markup(body, number, valid_papers)
         ids.add(number)
         titles.add(title)
         entries.append({**item, 'body': body.strip()})
