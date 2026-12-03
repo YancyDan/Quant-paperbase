@@ -14,7 +14,7 @@ jobs:
   build:
     permissions:
       contents: read
-      pages: read
+      pages: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
@@ -30,6 +30,8 @@ jobs:
         run: python3 scripts/check.py --dist
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
         if: github.event_name != 'pull_request'
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         if: github.event_name != 'pull_request'
         with:
