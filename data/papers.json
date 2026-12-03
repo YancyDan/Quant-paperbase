@@ -1,0 +1,448 @@
+[
+  {
+    "id": "Q01",
+    "title": "Empirical Asset Pricing via Machine Learning",
+    "authors": [
+      "Shihao Gu",
+      "Bryan Kelly",
+      "Dacheng Xiu"
+    ],
+    "year": "2020",
+    "venue": "The Review of Financial Studies",
+    "source_url": "https://doi.org/10.1093/rfs/hfz097",
+    "project_url": "",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q01.md"
+  },
+  {
+    "id": "Q02",
+    "title": "Qlib: An AI-oriented Quantitative Investment Platform",
+    "authors": [
+      "Xiao Yang",
+      "Weiqing Liu",
+      "Dong Zhou",
+      "Jiang Bian",
+      "Tie-Yan Liu"
+    ],
+    "year": "2020",
+    "venue": "arXiv (MSRA)",
+    "source_url": "https://arxiv.org/abs/2009.11189",
+    "project_url": "https://github.com/microsoft/qlib",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "2009.11189",
+    "advisor_related": false,
+    "review": "reviews/Q02.md"
+  },
+  {
+    "id": "Q03",
+    "title": "AlphaForge: A Framework to Mine and Dynamically Combine Formulaic Alpha Factors",
+    "authors": [
+      "Hao Shi",
+      "Weili Song",
+      "Xinting Zhang",
+      "Jiahe Shi",
+      "Cuicui Luo"
+    ],
+    "year": "2025",
+    "venue": "AAAI 2025",
+    "source_url": "https://arxiv.org/abs/2406.18394",
+    "project_url": "",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "2406.18394",
+    "advisor_related": false,
+    "review": "reviews/Q03.md"
+  },
+  {
+    "id": "Q04",
+    "title": "AlphaAgent: LLM-Driven Alpha Mining with Regularized Exploration to Counteract Alpha Decay",
+    "authors": [
+      "Ziyi Tang",
+      "Zechuan Chen",
+      "Jiarui Yang",
+      "Jiayao Mai",
+      "Yongsen Zheng",
+      "Keze Wang"
+    ],
+    "year": "2025",
+    "venue": "KDD 2025",
+    "source_url": "https://arxiv.org/abs/2502.16789",
+    "project_url": "https://github.com/RndmVariableQ/AlphaAgent",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "2502.16789",
+    "advisor_related": false,
+    "review": "reviews/Q04.md"
+  },
+  {
+    "id": "Q05",
+    "title": "R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization",
+    "authors": [
+      "Yuante Li",
+      "Xu Yang",
+      "Xiao Yang",
+      "Minrui Xu",
+      "Xisen Wang",
+      "Weiqing Liu",
+      "Jiang Bian"
+    ],
+    "year": "2025",
+    "venue": "NeurIPS 2025",
+    "source_url": "https://arxiv.org/abs/2505.15155",
+    "project_url": "https://github.com/microsoft/RD-Agent",
+    "category": "Alpha_Mining_And_Decay",
+    "arxiv_id": "2505.15155",
+    "advisor_related": false,
+    "review": "reviews/Q05.md"
+  },
+  {
+    "id": "Q06",
+    "title": "MASTER: Market-Guided Stock Transformer for Stock Price Forecasting",
+    "authors": [
+      "Tong Li",
+      "Zhaoyang Liu",
+      "Yanyan Shen",
+      "Xue Wang",
+      "Haokun Chen",
+      "Sen Huang"
+    ],
+    "year": "2024",
+    "venue": "AAAI 2024",
+    "source_url": "https://arxiv.org/abs/2312.15235",
+    "project_url": "https://github.com/SJTU-DMTai/MASTER",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "2312.15235",
+    "advisor_related": false,
+    "review": "reviews/Q06.md"
+  },
+  {
+    "id": "Q07",
+    "title": "DoubleAdapt: A Meta-learning Approach to Incremental Learning for Stock Trend Forecasting",
+    "authors": [
+      "Lifan Zhao",
+      "Shuming Kong",
+      "Yanyan Shen"
+    ],
+    "year": "2023",
+    "venue": "KDD 2023",
+    "source_url": "https://arxiv.org/abs/2306.09862",
+    "project_url": "https://github.com/SJTU-Quant/qlib",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "2306.09862",
+    "advisor_related": false,
+    "review": "reviews/Q07.md"
+  },
+  {
+    "id": "Q08",
+    "title": "FactorVAE: A Probabilistic Dynamic Factor Model Based on Variational Autoencoder for Predicting Cross-Sectional Stock Returns",
+    "authors": [
+      "Yitong Duan",
+      "Lei Wang",
+      "Qizhong Zhang",
+      "Jian Li"
+    ],
+    "year": "2022",
+    "venue": "AAAI 2022",
+    "source_url": "https://doi.org/10.1609/aaai.v36i4.20369",
+    "project_url": "",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q08.md"
+  },
+  {
+    "id": "Q09",
+    "title": "HIST: A Graph-based Framework for Stock Trend Forecasting via Mining Concept-Oriented Shared Information",
+    "authors": [
+      "Wentao Xu",
+      "Weiqing Liu",
+      "Lewen Wang",
+      "Yingce Xia",
+      "Jiang Bian",
+      "Jian Yin"
+    ],
+    "year": "2021",
+    "venue": "arXiv (MSRA)",
+    "source_url": "https://arxiv.org/abs/2110.13716",
+    "project_url": "https://github.com/microsoft/qlib",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "2110.13716",
+    "advisor_related": false,
+    "review": "reviews/Q09.md"
+  },
+  {
+    "id": "Q10",
+    "title": "StockMixer: A Simple Yet Strong MLP-Based Architecture for Stock Price Forecasting",
+    "authors": [
+      "Jinyong Fan",
+      "Yanyan Shen"
+    ],
+    "year": "2024",
+    "venue": "AAAI 2024",
+    "source_url": "https://doi.org/10.1609/aaai.v38i8.28681",
+    "project_url": "https://github.com/SJTU-DMTai/StockMixer",
+    "category": "E2E_Temporal_CrossStock",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q10.md"
+  },
+  {
+    "id": "Q11",
+    "title": "Deep Learning for Portfolio Optimization",
+    "authors": [
+      "Zihao Zhang",
+      "Stefan Zohren",
+      "Stephen Roberts"
+    ],
+    "year": "2020",
+    "venue": "The Journal of Financial Data Science",
+    "source_url": "https://arxiv.org/abs/2005.13665",
+    "project_url": "",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "2005.13665",
+    "advisor_related": false,
+    "review": "reviews/Q11.md"
+  },
+  {
+    "id": "Q12",
+    "title": "Integrating Prediction in Mean-Variance Portfolio Optimization",
+    "authors": [
+      "Andrew Butler",
+      "Roy H. Kwon"
+    ],
+    "year": "2023",
+    "venue": "Quantitative Finance",
+    "source_url": "https://arxiv.org/abs/2102.09287",
+    "project_url": "",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "2102.09287",
+    "advisor_related": false,
+    "review": "reviews/Q12.md"
+  },
+  {
+    "id": "Q13",
+    "title": "Distributionally Robust End-to-End Portfolio Construction",
+    "authors": [
+      "Giorgio Costa",
+      "Garud N. Iyengar"
+    ],
+    "year": "2023",
+    "venue": "Quantitative Finance",
+    "source_url": "https://arxiv.org/abs/2206.05134",
+    "project_url": "",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "2206.05134",
+    "advisor_related": false,
+    "review": "reviews/Q13.md"
+  },
+  {
+    "id": "Q14",
+    "title": "AlphaPortfolio: Goal-Oriented Investment Management Through Deep Reinforcement Learning",
+    "authors": [
+      "Lin William Cong",
+      "Ke Tang",
+      "Jingyuan Wang"
+    ],
+    "year": "2026",
+    "venue": "NBER / SSRN Working Paper",
+    "source_url": "https://doi.org/10.3386/w35195",
+    "project_url": "",
+    "category": "E2E_Portfolio_Optimization",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q14.md"
+  },
+  {
+    "id": "Q15",
+    "title": "Beyond the Global Giant: Comparing ChatGPT and Three Chinese Large Language Models in Predicting Stock Returns from News Headlines",
+    "authors": [
+      "Lisheng Yu",
+      "Zhongwen Cai",
+      "Yanyan Wang",
+      "Gerald J. Lobo",
+      "Yi Zheng"
+    ],
+    "year": "2025",
+    "venue": "SSRN Working Paper",
+    "source_url": "https://doi.org/10.2139/ssrn.5177226",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": true,
+    "review": "reviews/Q15.md"
+  },
+  {
+    "id": "Q16",
+    "title": "Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models",
+    "authors": [
+      "Alejandro Lopez-Lira",
+      "Yuehua Tang"
+    ],
+    "year": "2023",
+    "venue": "arXiv / SSRN",
+    "source_url": "https://arxiv.org/abs/2304.07619",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "2304.07619",
+    "advisor_related": false,
+    "review": "reviews/Q16.md"
+  },
+  {
+    "id": "Q17",
+    "title": "基于机器学习的商誉减值预测模型",
+    "authors": [
+      "王艳艳",
+      "蔡钟文",
+      "于李胜"
+    ],
+    "year": "2024",
+    "venue": "会计研究",
+    "source_url": "https://www.asc.net.cn/",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": true,
+    "review": "reviews/Q17.md"
+  },
+  {
+    "id": "Q18",
+    "title": "Debiasing Earnings Persistence Estimates",
+    "authors": [
+      "Brian Rountree",
+      "Konduru Sivaramakrishnan",
+      "Yanyan Wang",
+      "Lisheng Yu"
+    ],
+    "year": "2024",
+    "venue": "Review of Accounting Studies",
+    "source_url": "https://doi.org/10.1007/s11142-023-09789-2",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": true,
+    "review": "reviews/Q18.md"
+  },
+  {
+    "id": "Q19",
+    "title": "Analysts' Technological Proximity Knowledge and Earnings Forecasts",
+    "authors": [
+      "Lisheng Yu",
+      "Zehao Wang",
+      "Wentao Li"
+    ],
+    "year": "2026",
+    "venue": "Accounting & Finance",
+    "source_url": "https://doi.org/10.1111/acfi.70102",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": true,
+    "review": "reviews/Q19.md"
+  },
+  {
+    "id": "Q20",
+    "title": "Proactive Suppliers: Negative Environmental & Social-Related Media Coverage and Strategic Responses in Supply Chains",
+    "authors": [
+      "Ran An",
+      "Shangjie Han",
+      "Yanyan Wang",
+      "Lisheng Yu"
+    ],
+    "year": "2025",
+    "venue": "Research Square Preprint",
+    "source_url": "https://doi.org/10.21203/rs.3.rs-8178582/v1",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": true,
+    "review": "reviews/Q20.md"
+  },
+  {
+    "id": "Q21",
+    "title": "What You Say and How You Say It Matters: Predicting Stock Volatility Using Verbal and Vocal Cues",
+    "authors": [
+      "Yu Qin",
+      "Yi Yang"
+    ],
+    "year": "2019",
+    "venue": "ACL 2019",
+    "source_url": "https://aclanthology.org/P19-1038/",
+    "project_url": "",
+    "category": "LLM_Multimodal_Fundamental",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q21.md"
+  },
+  {
+    "id": "Q22",
+    "title": "The Price Impact of Order Book Events",
+    "authors": [
+      "Rama Cont",
+      "Arseniy Kukanov",
+      "Sasha Stoikov"
+    ],
+    "year": "2014",
+    "venue": "Journal of Financial Econometrics",
+    "source_url": "https://doi.org/10.1093/jjfinec/nbt003",
+    "project_url": "",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "1011.6402",
+    "advisor_related": false,
+    "review": "reviews/Q22.md"
+  },
+  {
+    "id": "Q23",
+    "title": "DeepLOB: Deep Convolutional Neural Networks for Limit Order Books",
+    "authors": [
+      "Zihao Zhang",
+      "Stefan Zohren",
+      "Stephen Roberts"
+    ],
+    "year": "2019",
+    "venue": "IEEE Transactions on Signal Processing",
+    "source_url": "https://arxiv.org/abs/1808.03668",
+    "project_url": "https://github.com/zcakhaa/DeepLOB-Deep-Convolutional-Neural-Networks-for-Limit-Order-Books",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "1808.03668",
+    "advisor_related": false,
+    "review": "reviews/Q23.md"
+  },
+  {
+    "id": "Q24",
+    "title": "Deep Order Flow Imbalance: Extracting Alpha at Multiple Horizons from the Limit Order Book",
+    "authors": [
+      "Petter N. Kolm",
+      "Jeremy Turiel",
+      "Nicholas Westray"
+    ],
+    "year": "2023",
+    "venue": "Mathematical Finance",
+    "source_url": "https://doi.org/10.1111/mafi.12413",
+    "project_url": "",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "",
+    "advisor_related": false,
+    "review": "reviews/Q24.md"
+  },
+  {
+    "id": "Q25",
+    "title": "Generative AI for End-to-End Limit Order Book Modelling: A Token-Level Autoregressive Generative Model of Message Flow Using a Deep State Space Network",
+    "authors": [
+      "Peer Nagy",
+      "Sascha Frey",
+      "Silvia Sapora",
+      "Kang Li",
+      "Anisoara Calinescu",
+      "Stefan Zohren",
+      "Jakob Foerster"
+    ],
+    "year": "2023",
+    "venue": "ACM ICAIF 2023",
+    "source_url": "https://arxiv.org/abs/2309.00638",
+    "project_url": "",
+    "category": "HFT_Microstructure_LOB",
+    "arxiv_id": "2309.00638",
+    "advisor_related": false,
+    "review": "reviews/Q25.md"
+  }
+]

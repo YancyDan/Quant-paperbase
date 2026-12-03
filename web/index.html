@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="量化投资文献、逐篇解读与跨篇综述。">
+  <meta name="color-scheme" content="light dark">
+  <title>量化投资文献库 · Quant PaperBase</title>
+  <script>
+    (() => {
+      let preference;
+      try { preference = localStorage.getItem('quant-paperbase-theme'); } catch {}
+      document.documentElement.dataset.theme = preference === 'light' || preference === 'dark'
+        ? preference : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-priorities="{{PRIORITIES}}">
+  <header class="top-bar">
+    <div class="shell header-content">
+      <a class="wordmark" href="#catalog">Quant PaperBase</a>
+      <nav class="views" aria-label="文献视图">
+        <a href="#catalog" id="all-tab">全部文献 <span class="count"></span></a>
+        <a href="#synthesis" id="synthesis-tab">跨篇综述 <span class="count"></span></a>
+      </nav>
+      <button type="button" id="theme-toggle" aria-pressed="false">深色</button>
+    </div>
+  </header>
+  <main class="shell catalog">
+    <h1 class="sr-only">量化投资文献库</h1>
+    <section class="filters" id="filters" aria-label="文献筛选">
+      <form class="filter-strip" id="controls" role="search">
+        <div class="search">
+          <label class="sr-only" for="query">搜索文献</label>
+          <input id="query" type="search" placeholder="搜索标题、作者、方法或数据集" autocomplete="off" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+        <select id="year" aria-label="年份"><option value="">年份</option></select>
+        <select id="priority" aria-label="优先级"><option value="">优先级</option></select>
+        <select id="sort" aria-label="排序">
+          <option value="priority">排序 · 优先级</option>
+          <option value="recent">排序 · 最新年份</option>
+          <option value="number">排序 · 文献编号</option>
+        </select>
+        <button type="button" class="chip" id="code-only" aria-pressed="false">仅看开源代码</button>
+        <button type="button" class="chip" id="advisor-only" aria-pressed="false">于李胜团队</button>
+        <div class="filter-status">
+          <output id="status" aria-live="polite"></output>
+          <button type="button" id="clear-filters" hidden>清除</button>
+        </div>
+      </form>
+      <div class="topics" id="topics" role="group" aria-label="专题"></div>
+    </section>
+    <div class="workspace">
+      <ol class="paper-list" id="results" aria-label="论文清单"></ol>
+      <section class="reader" id="reader" aria-label="论文解读" hidden>
+        <a class="back" id="back" href="#catalog">← 返回列表</a>
+        <article id="paper-detail"></article>
+      </section>
+    </div>
+    <noscript><p>使用浏览器查看目录需要 JavaScript，也可以打开<a href="reading-guide.html">逐篇总览</a>。</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <nav class="shell footer-links" aria-label="文献库工具">
+      <a href="reading-guide.html">逐篇总览</a>
+      <a href="master_table.csv">CSV</a>
+      <a href="about.html">关于文献库</a>
+      <a href="synthesis.html">综述总览</a>
+      <a href="https://github.com/YancyDan/Quant-paperbase">GitHub</a>
+    </nav>
+  </footer>
+  <template id="chapters">
+      {{REVIEW_SECTIONS}}
+  </template>
+  <script type="application/json" id="synthesis-data">{{SYNTHESIS_DATA}}</script>
+  <script type="application/json" id="paper-data">
+{{PAPER_DATA}}
+  </script>
+</body>
+</html>
